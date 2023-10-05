@@ -27,6 +27,6 @@ Details are as follows：
 
 <img width="676" alt="image" src="https://github.com/Num-Nine/CVE/assets/137511016/a6cdeb74-3a40-4c87-ba61-df5cad644cf1">
 
-No verification results in any file upload
+
 
 
