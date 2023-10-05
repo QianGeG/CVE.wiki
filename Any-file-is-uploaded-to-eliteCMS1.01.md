@@ -1,6 +1,10 @@
 Name of the affected product：elitecms
+
 The affected version：1.01
+
 Vulnerability type：Arbitrary file upload
+
+
 Details are as follows：
 
 1.Download address: http://www.elitecms.net/download.php?download=eliteCMS
