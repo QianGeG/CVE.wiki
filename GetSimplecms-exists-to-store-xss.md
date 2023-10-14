@@ -1,3 +1,7 @@
+0.Open source address：
+
+https://github.com/GetSimpleCMS/GetSimpleCMS
+
 1.GetSimple Version：3.4.0a
 
 2.Download address: https://codeload.github.com/GetSimpleCMS/GetSimpleCMS/zip/refs/heads/master
